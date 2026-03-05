@@ -37,7 +37,7 @@ public class TeammateAI : MonoBehaviour
             {
                 _agent.isStopped = true;
                 LookAtTarget(_targetEnemy.transform.position);
-                _weapon.FireWeapon();
+                _weapon.FireWeapon(_targetEnemy.transform);
             }
             else if (distance <= _detectionRange)
             {
